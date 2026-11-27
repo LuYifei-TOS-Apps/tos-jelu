@@ -1,0 +1,33 @@
+{
+  "id": "jelu",
+  "recipe": "jelu-v1",
+  "version": "0.88.4.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-jelu#readme",
+  "official": "https://github.com/bayang/jelu",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Jelu",
+      "auth": "bayang and contributors",
+      "descript": "Keep a self-hosted book library and track your reading, shelves and reviews.",
+      "important": "Use port 19190 on a trusted network and create the administrator on first launch.",
+      "release_note": "Initial TOS package for Jelu 0.88.4."
+    },
+    "zh-cn": {
+      "name": "Jelu",
+      "auth": "bayang 与贡献者",
+      "descript": "在 NAS 上管理个人书库、阅读进度、书架和书评。",
+      "important": "请在可信网络使用 19190 端口，首次打开后创建管理员。",
+      "release_note": "首次发布 Jelu 0.88.4 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Jelu",
+      "auth": "bayang 與貢獻者",
+      "descript": "在 NAS 上管理個人書庫、閱讀進度、書架與書評。",
+      "important": "請於可信網絡使用 19190 連接埠，首次開啟後建立管理員。",
+      "release_note": "首次發佈 Jelu 0.88.4 的 TOS 安裝套件。"
+    }
+  }
+}
